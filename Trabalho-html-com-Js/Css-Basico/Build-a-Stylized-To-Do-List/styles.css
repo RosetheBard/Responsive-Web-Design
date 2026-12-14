@@ -1,0 +1,68 @@
+/* Seus elementos a não devem ter nenhuma decoração de texto.
+
+Você deve definir a cor do texto dos links não visitados para uma cor de sua escolha.
+
+Quando os links são visitados, a cor deve mudar para outra cor de sua escolha.
+
+Quando os links são passados o mouse por cima, a cor deve mudar para outra cor de sua escolha.
+
+Quando os links são focados, deve haver um contorno colorido em torno do link.
+
+Quando os links são clicados, a cor deve mudar para outra cor de sua escolha. */
+
+body {
+    background-color: #E2ECE9;
+    padding: 20px;
+}
+
+.todo-body {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.todo-list {
+    list-style:none;
+    padding-left: 0;
+}
+
+.todo-item {
+    background-color: #F8F9FA ;
+    min-height: fit-content;
+    max-height: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.sub-item {
+    list-style-position: inside;
+    text-align: center;
+    padding-left: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+.sub-item-link:link {
+    color: black;
+}
+
+.sub-item-link:visited {
+    color: brown;
+}
+
+.sub-item-link:hover {
+    color: darkorange; /* 'azure' quase some no fundo 'antiquewhite' */
+}
+
+.sub-item-link:focus-visible {
+    outline: 2px solid blueviolet;
+    color: blueviolet;
+}
+
+.sub-item-link:active {
+    color: red;
+}

@@ -1,0 +1,72 @@
+/*
+done:
+Você deve definir a cor de fundo do elemento body para um valor diferente de branco.
+
+Você deve aplicar os seguintes estilos ao elemento .blog-post-card:
+x Um fundo branco.
+x Cantos arredondados.
+x Uma largura de sua escolha.
+x O alinhamento de texto da sua escolha. 
+
+O elemento .post-content deve ser estilizado para que haja espaçamento interno dentro do cartão.
+
+O elemento .post-img deve ser estilizado para que a imagem preencha toda a largura do cartão e tenha uma borda inferior.
+
+Os elementos  devem ter uma cor de texto diferente da padrão e margens em todos os lados.
+
+O elemento .read-more deve ser estilizado como um botão e possuir:
+x Uma cor de texto diferente da padrão.
+x Uma cor de fundo.
+x Margens em todos os lados.
+Preenchimento em todos os lados.
+x Cantos arredondados.
+x Uma propriedade display definida como inline-block.
+x Um efeito hover que altera sua cor de fundo.
+
+to-do:
+
+*/
+
+body{
+    background-color: pink;
+    padding: 40px;
+    justify-items: center;
+}
+
+.blog-post-card {
+    background-color: white;
+    border-radius: 20px;
+    width: 80%;
+    text-align: center;
+}
+
+.post-img {
+    width: 100%;
+    border-bottom: 3px solid darksalmon;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.post-content {
+    padding: 10px;
+}
+
+.post-title, .post-excerpt {
+    color: darkred;
+    margin: 5px;
+}
+
+.read-more {
+    text-decoration: none;
+    color: white;
+    background-color: brown;
+    margin: 10px;
+    padding: 4px;
+    display: inline-block;
+    border-radius: 5px;
+    
+}
+
+.read-more:hover {
+    background-color: black;
+}
